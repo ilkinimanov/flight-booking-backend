@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CDEE3DA1-DEFA-4A65-B3C7-DB8AEE420A22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flight.API", "src\Flight.API\Flight.API.csproj", "{13C4BDAC-A4AF-4FCC-94BC-DD0650756DD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flight.Domain", "src\Flight.Domain\Flight.Domain.csproj", "{ACA768CC-042A-4BD7-A7F9-41A641D5A8E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flight.Infrastructure", "src\Flight.Infrastructure\Flight.Infrastructure.csproj", "{68306FF4-B250-4AC6-A308-E9886D86A7D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13C4BDAC-A4AF-4FCC-94BC-DD0650756DD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13C4BDAC-A4AF-4FCC-94BC-DD0650756DD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13C4BDAC-A4AF-4FCC-94BC-DD0650756DD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13C4BDAC-A4AF-4FCC-94BC-DD0650756DD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACA768CC-042A-4BD7-A7F9-41A641D5A8E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACA768CC-042A-4BD7-A7F9-41A641D5A8E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACA768CC-042A-4BD7-A7F9-41A641D5A8E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACA768CC-042A-4BD7-A7F9-41A641D5A8E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68306FF4-B250-4AC6-A308-E9886D86A7D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68306FF4-B250-4AC6-A308-E9886D86A7D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68306FF4-B250-4AC6-A308-E9886D86A7D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68306FF4-B250-4AC6-A308-E9886D86A7D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{13C4BDAC-A4AF-4FCC-94BC-DD0650756DD4} = {CDEE3DA1-DEFA-4A65-B3C7-DB8AEE420A22}
+		{ACA768CC-042A-4BD7-A7F9-41A641D5A8E1} = {CDEE3DA1-DEFA-4A65-B3C7-DB8AEE420A22}
+		{68306FF4-B250-4AC6-A308-E9886D86A7D3} = {CDEE3DA1-DEFA-4A65-B3C7-DB8AEE420A22}
+	EndGlobalSection
+EndGlobal
